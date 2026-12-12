@@ -1,0 +1,40 @@
+TÍTULO: ARGOS V1: Sistema Integral de Reconocimiento y Seguridad en Entornos Espeleológicos.
+1. RESUMEN EJECUTIVO
+1.1. Descripción breve del problema.
+1.2. Solución ARGOS en una frase.
+1.3. Impacto esperado en la seguridad del explorador.
+2. PLANTEAMIENTO DEL PROBLEMA Y CONTEXTO
+2.1. Riesgos en la espeleología (Atmósferas deficientes, atrapamientos, visibilidad).
+2.2. Estadísticas de accidentes en espacios confinados (Fuentes: OSHA, NIOSH, Federación de Espeleología).
+2.3. Limitaciones de las soluciones actuales (Por qué los equipos actuales no son suficientes).
+3. INVESTIGACIÓN DEL ESTADO DEL ARTE (State of the Art)
+3.1. Tecnologías existentes en monitoreo ambiental minero/espeleológico.
+3.2. Uso de LoRa en entornos subterráneos (Investigación académica sobre propagación de señales).
+3.3. Visión computacional en baja luminosidad (Papers de Google Scholar/IEEE).
+4. ARQUITECTURA TÉCNICA (El núcleo del proyecto)
+4.1. Hardware y Electrónica:
+Núcleo de procesamiento (Raspberry Pi 5: Justificación de potencia vs. consumo).
+Sensores Ambientales (CO2, O2, Temp/Humedad): Modelos específicos y precisión.
+Sensores de Distancia (LiDAR o Ultrasonido): Rango y precisión.
+Módulos de Comunicación (LoRa SX1276/SX1262 + Wi-Fi).
+4.2. Software e Inteligencia Artificial:
+Sistema Operativo (Raspberry Pi OS).
+Algoritmos de Visión Computacional (YOLO, OpenCV): Detección de anomalías.
+Lógica de Mitigación de Riesgos (Diagrama de flujo de decisiones).
+4.3. Mecatrónica y Diseño Industrial:
+Diseño del chasis (Resistencia al agua IP67/IP68, golpes).
+Ergonomía y fijación (Mochila, casco o robot autónomo).
+Gestión térmica y de energía (Baterías LiPo, autonomía estimada).
+5. PROTOCOLO DE SEGURIDAD Y NORMATIVA
+5.1. Umbrales críticos (Ej. <19.5% O2, >5000ppm CO2).
+5.2. Trazabilidad de evidencias (Logs, timestamp, geolocalización relativa).
+5.3. Cumplimiento normativo (Referencias a normas de seguridad laboral de tu país o internacionales).
+6. VIABILIDAD Y DESARROLLO
+6.1. Presupuesto estimado (BOM - Bill of Materials).
+6.2. Cronograma de desarrollo (Fases: Prototipo, Pruebas de campo, Iteración).
+6.3. Desafíos técnicos y soluciones propuestas.
+7. IMPACTO Y COMPARTICIÓN (Requisito FLL)
+7.1. Beneficiarios directos e indirectos.
+7.2. Plan para compartir la solución (Open Source, colaboración con cuerpos de rescate).
+8. BIBLIOGRAFÍA Y REFERENCIAS
+Enlaces reales a artículos, datasheets y normas (No inventados).
