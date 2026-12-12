@@ -1,0 +1,8 @@
+"Reference","Qty","Value","DNP","Exclude from BOM","Exclude from Board","Footprint","Datasheet"
+"C1,C2,C3,C4","4","100 nF","","","","Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm",""
+"Condensador_Bateria1","1","330 µF","","","","Capacitor_THT:CP_Radial_D8.0mm_P3.50mm",""
+"ESP1","1","ESP32-DEVKIT-V1","","","","ESP32:MODULE_ESP32_DEVKIT_V1",""
+"J1,J2,J3,J4","4","110990030","","","","Chapa 4-pin:SEEED_110990030",""
+"J5","1","XT90PW-M","","","","XT90:AMASS_XT90PW-M",""
+"R1,R2,R3,R4,R5,R6,R7,R8","8","220 Ω","","","","Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal",""
+"U1,U2,U3,U4","4","DRV8825_STEPPER_MOTOR_DRIVER_CARRIER","","","","DRV8825:IC_DRV8825_STEPPER_MOTOR_DRIVER_CARRIER",""
