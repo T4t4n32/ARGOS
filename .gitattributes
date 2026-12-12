@@ -1,0 +1,10 @@
+# Archivos de KiCad y CAD: sin conversion de finales de linea
+*.kicad_pcb -text
+*.kicad_sch -text
+*.kicad_pro -text
+*.kicad_prl -text
+*.kicad_sym -text
+*.kicad_mod -text
+*.step -text
+*.stp -text
+*.stl binary
