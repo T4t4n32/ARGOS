@@ -94,4 +94,8 @@ credentials.json
 # Local-only folders (policy)
 # =========================
 .calibots-kairos-platform/
-.github/workflows/
+.github/workflows/.history/
+*-backups/
+fp-info-cache
+*.lck
+_autosave-*
