@@ -60,7 +60,12 @@ start_frontend() {
         cd "$PROJECT_DIR/Lovable-UI" || exit 1
         
         # Ejecutar en segundo plano. "-- --host" expone la app web en la red local
-        nohup npm run dev -- --host > "$LOG_DIR/frontend.log" 2>&1 &
+        # Vite 7 pide Node 20.19 o 22.12 en adelante y Bookworm trae 18: si no alcanza, se corre con Bun.
+        if node -e 'const [a,b]=process.versions.node.split(".").map(Number);process.exit((a===20&&b>=19)||(a===22&&b>=12)||a>22?0:1)' 2>/dev/null; then
+            nohup npm run dev -- --host > "$LOG_DIR/frontend.log" 2>&1 &
+        else
+            nohup "$(command -v bun || echo "$HOME/.bun/bin/bun")" --bun run dev --host > "$LOG_DIR/frontend.log" 2>&1 &
+        fi
         local pid=$!
         echo $pid > "$FRONTEND_PID_FILE"
         echo_green "Frontend iniciado con éxito (PID: $pid). Disponible en la red."
